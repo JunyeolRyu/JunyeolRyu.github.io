@@ -47,7 +47,7 @@ permalink: /research/
 .research .title {
   font-size: 1.12rem;
   line-height: 1.45;
-  color: #0056b3;
+  color: #003d80;
   margin: 0 0 4px;
 }
 
@@ -56,17 +56,17 @@ permalink: /research/
   content: "•";
   position: absolute;
   left: 0;
-  color: #0056b3;
+  color: #003d80;
 }
 
 .research .title a {
-  color: #0056b3;
+  color: #003d80;
   text-decoration: none;
-  border-bottom: 1px solid rgba(0,86,179,.3);
+  border-bottom: 1px solid rgba(0,61,128,.3);
 }
 
 .research .title a:hover {
-  border-bottom-color: #0056b3;
+  border-bottom-color: #003d80;
 }
 
 .research .meta strong {
