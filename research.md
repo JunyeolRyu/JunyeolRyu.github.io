@@ -228,7 +228,7 @@ permalink: /research/
 
   <div class="paper">
     <p class="title">
-      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7025078" target="_blank" rel="noopener">Quasi-Vertical Integration, Low-Cost Entrants, and Multi-Market Contact: Coordination and Competition in Regional Gasoline Station Market</a>
+      <a href="https://junyeolryu.github.io/JMP_Junyeol_Ryu.pdf" target="_blank" rel="noopener">Quasi-Vertical Integration, Low-Cost Entrants, and Multi-Market Contact: Coordination and Competition in Regional Gasoline Station Market</a>
     </p>
     <p class="meta">
       with Qi Ge and Myongjin Kim &middot; <em>1st author</em> (2024)<br>
