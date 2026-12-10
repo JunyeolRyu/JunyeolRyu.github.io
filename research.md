@@ -46,6 +46,7 @@ permalink: /research/
 
 .research .title {
   font-size: 1.12rem;
+  font-weight: 600; 
   line-height: 1.45;
   color: #003d80;
   margin: 0 0 4px;
@@ -138,7 +139,7 @@ permalink: /research/
 
 @media (max-width: 640px) {
   .research h3        { font-size: 1.15rem; margin: 34px 0 18px; }
-  .research .title    { font-size: 1.02rem; }
+  .research .title    { font-size: 1.1rem; }
   .research .meta     { font-size: 0.93rem; }
   .research summary   { font-size: 0.92rem; }
   .research .abs-body {
