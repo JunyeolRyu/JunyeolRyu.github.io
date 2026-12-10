@@ -311,7 +311,7 @@ hourly generation data from 2012 to 2024, this paper empirically examines the be
 
   <div class="paper">
     <p class="title">A Study of Renewable Energy Policy on the Electricity Market in South Korea, Jeju</p>
-    <p class="meta">with Honseok So(2025)</p>
+    <p class="meta">with Honseok So (2025)</p>
   </div>
 
 
