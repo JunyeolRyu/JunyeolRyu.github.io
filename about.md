@@ -274,7 +274,7 @@ ul.news-list li::before {
       </p>
 
       <p class="lead">
-        I will be on the 2026-2027 job market.
+        I will be in the 2026-2027 job market.
       </p>
 
 
