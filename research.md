@@ -291,20 +291,33 @@ hourly generation data from 2012 to 2024, this paper empirically examines the be
 
 
   <div class="paper">
-    <p class="title">Gas Station Location Selection with Within and Across Market Power</p>
-    <p class="meta">(2024)</p>
-  </div>
-
-  <div class="paper">
     <p class="title">The Impact of SAF on Supply Chain, Market Outcome</p>
     <p class="meta">(2024)</p>
   </div>
 
+
+  <div class="paper">
+    <p class="title">Energy Poicy, Environmental Benefits, and Consumer Welfare</p>
+    <p class="meta">(2026)</p>
+  </div>
+
+  
   <div class="paper">
     <p class="title">Reshaping Entrepreneurship? Lessons from the Kansas Tax Experiment</p>
     <p class="meta">with Bowei Dong (2026)</p>
   </div>
 
 
+  <div class="paper">
+    <p class="title">A Study of Renewable Energy Policy on the Electricity Market in South Korea, Jeju</p>
+    <p class="meta">with Honseok So(2025)</p>
+  </div>
+
+
+  <div class="paper">
+    <p class="title">Health Improvement, Eenrgy Saving, and Firm's Strategy</p>
+    <p class="meta">(2026)</p>
+  </div>
+  
    
 </div>
