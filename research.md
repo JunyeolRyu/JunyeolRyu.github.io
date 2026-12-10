@@ -165,7 +165,7 @@ permalink: /research/
     </p>
     <p class="meta">
       with Minhae Kim and Myongjin Kim &middot; <em>co 1st author</em><br>
-      <span class="status"><em><u>Forthcoming</u></em> at <strong>Review of Industrial Organization</strong></span>
+      <span class="status"><strong>Review of Industrial Organization</strong>,Volume 68, pages 367–402 (2026)</span>
     </p>
   </div>
 
@@ -228,7 +228,7 @@ permalink: /research/
 
   <div class="paper">
     <p class="title">
-      <a href="https://junyeolryu.github.io/JMP_Junyeol_Ryu.pdf" target="_blank" rel="noopener">Quasi-Vertical Integration, Low-Cost Entrants, and Multi-Market Contact: Coordination and Competition in Regional Gasoline Station Market</a>
+      <a href="https://junyeolryu.github.io/JMP_Junyeol_Ryu.pdf" target="_blank" rel="noopener">Entry Policy and Repeated Firm Contact: Evidence From Gasoline Markets</a>
     </p>
     <p class="meta">
       with Qi Ge and Myongjin Kim &middot; <em>1st author</em> (2024)<br>
@@ -262,19 +262,20 @@ organizational productivity and product quality. Using the difference-in-differe
 
 
   <div class="paper">
-    <p class="title">A Study on the Competition of LNG Power Generation in the Korean Electricity Market following the Introduction Method</p>
+    <p class="title">Energy Security and Competition in South Korea</p>
     <p class="meta">
-      with Hongseok So, Daewook Kim, and Mankeun Kim (2024)<br>
-      <span class="status"><em><u>Under review</u></em> at <strong>Energy Policy</strong></span>
+      with Eric Lewis, Myongjin Kim, Hongseok So, Mankeun Kim, and Daewook Kim &middot; <em>co 1st author</em> (2024)
     </p>
     <details>
       <summary>Abstract</summary>
       <div class="abs-body">
-        This study empirically compares and analyzes the cost efficiency of two LNG import methods—private direct import and the Korea Gas Corporation's average rate system—in terms of fuel cost under buyer and seller market conditions in the global LNG market. Using Asian LNG spot prices (JKM) from January 2015 to May 2023, the Bai-Perron test was applied to identify changes in market structure. Contrary to the perception that direct importers would hold a cost advantage in buyer markets and KOGAS-supplied generators in seller markets, the empirical analysis revealed that direct importers are relatively advantageous in both market types, with their competitiveness being particularly pronounced in seller markets. This study reexamines the impact of the high market responsiveness and cost efficiency of private direct importers on the electricity system.
+        We study the impact of upstream shock and downstream decentralization in the LNG sector on electricity wholesale price, cost efficiency, and risk allocation. Using
+hourly generation data from 2012 to 2024, this paper empirically examines the behavioral differences between private and government generators, focusing on the upstream cost shock to investigate how strategic behavior affects the electricity market outcome and suggests the structural limitations inherent in heterogeneity between semi-liberalization and a centralized price-setting mechanism. We find that while decentralization increases cost efficiency in normal situations, during a cost shock in the upstream market, strategic behavior from private generators may increase burdens on energy security and energy institutes by adjusting product type and quantity.
       </div>
     </details>
   </div>
 
+ 
 
   <!-- ======================================================
        WORKS IN PROGRESS
