@@ -328,7 +328,7 @@ ul.news-list li::before {
 
   <div class="news-section">
 
-    <h2>Recent Updates</h2>
+    <h2>Recent Updates (December 2026)</h2>
 
 
     <div class="news-cols">
@@ -344,15 +344,10 @@ ul.news-list li::before {
 
           <li>
             <span class="news-date">&lt; Sep 2026 &gt;</span> 
-            "Quasi-Vertical Integration, Low-Cost Entrants, and Multi-Market Contact: Coordination and Competition in Regional Gasoline Station Market"
+            "Entry Policy and Repeated Firm Contact: Evidence from Gasoline Markets"
             is <em><u>under review </u></em> at <em><b>Journal of Industrial Economics</b></em>.
           </li>
 
-          <li>
-            <span class="news-date">&lt; Jun 2026 &gt;</span> 
-            "A Study on the Competition of LNG Power Generation in the Korean Electricity Market following the Import Method"
-            is <em><u>under review</u></em> at <em><strong>Energy Policy</strong></em>.
-          </li>
 
           <li>
             <span class="news-date">&lt; May 2026 &gt;</span> 
@@ -394,18 +389,13 @@ ul.news-list li::before {
 
       <div class="news-col">
 
-        <h3>Conferences and Seminars</h3>
+        <h3>Conferences &amp; Seminars</h3>
 
         <ul class="news-list">
 
           <li>
             <span class="news-date">&lt; Jan 2027 &gt;</span> 
             <strong>ASSA 2027 Annual Meeting</strong> (Washington, D.C.) - <em>scheduled</em>
-          </li>
-
-          <li>
-            <span class="news-date">&lt; Nov 2026 &gt;</span> 
-            <strong>Southern Economic Association (SEA) 2026 Annual Meeting</strong> (Houston, TX) - <em>scheduled</em>
           </li>
 
           <li>
